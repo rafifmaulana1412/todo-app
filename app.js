@@ -1,7 +1,7 @@
 require('dotenv').config();
 const express = require('express')
 const sequelize = require('./config/database');
-const todoRoutes = require('./routes/todoRoutes');
+const todoRoutes= require('./Routes/todoRoutes')
 
 
 const app = express();
